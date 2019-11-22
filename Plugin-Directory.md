@@ -23,7 +23,7 @@ Configuration:
 
 * `ENCODING` (character encoding to assume; defaults to UTF-8)
 * `REPLACE_CHARS` (a list of pairs of bad character and suggested replacement)
-* `TOKEN_REGEXES` (a list of regexes that each whitespace-separate token must match one of) — new in 0.2
+* `TOKEN_REGEXES` (a list of regexes that each whitespace-separated token must match one of) — new in 0.2
 
 ## `text_validator.plugins.ref_line_format`
 
